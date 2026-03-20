@@ -1,0 +1,29 @@
+# Sales Monthly Report Configuration
+# Generate with: python -m src.cli report --config configs/sales_monthly.yaml
+
+report_type: sales
+title: "Sales Executive Report — FY 2024"
+output_dir: reports/output
+
+source:
+  type: csv
+  path: data/raw/sales_sample.csv
+
+date_column: order_date
+date_from: "2024-01-01"
+date_to: "2024-12-31"
+
+kpis:
+  - revenue
+  - units
+  - gross_profit
+  - attainment_pct
+  - gross_margin_pct
+
+dimensions:
+  - region
+  - product
+  - rep_name
+  - year_month
+
+include_raw_data: false

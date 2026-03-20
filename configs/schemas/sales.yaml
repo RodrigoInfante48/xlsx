@@ -1,0 +1,50 @@
+# JSON Schema for sales report config validation
+type: object
+required:
+  - report_type
+  - title
+  - source
+properties:
+  report_type:
+    type: string
+    enum: [sales, finance, operations]
+  title:
+    type: string
+  output_dir:
+    type: string
+    default: reports/output
+  source:
+    type: object
+    required: [type]
+    properties:
+      type:
+        type: string
+        enum: [csv, json, parquet, sql, api, excel]
+      path:
+        type: string
+      connection_string:
+        type: string
+      query:
+        type: string
+      url:
+        type: string
+  date_column:
+    type: string
+    default: date
+  date_from:
+    type: string
+    format: date
+  date_to:
+    type: string
+    format: date
+  kpis:
+    type: array
+    items:
+      type: string
+  dimensions:
+    type: array
+    items:
+      type: string
+  include_raw_data:
+    type: boolean
+    default: false

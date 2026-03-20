@@ -28,3 +28,17 @@ __pycache__
 .cache/
 XlsxWriter.egg-info/
 .vscode/
+
+# xlsx-bi-toolkit specific
+reports/output/*.xlsx
+reports/output/*.csv
+data/processed/
+.venv/
+venv/
+.env
+.env.local
+*.log
+logs/
+htmlcov/
+coverage.xml
+.mypy_cache/

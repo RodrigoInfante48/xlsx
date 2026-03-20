@@ -1,0 +1,19 @@
+# Core runtime dependencies
+xlsxwriter>=3.2.0
+pandas>=2.0.0
+numpy>=1.24.0
+pyyaml>=6.0
+
+# Optional: SQL sources
+# sqlalchemy>=2.0
+# psycopg2-binary>=2.9
+# pymysql>=1.1
+
+# Optional: REST API sources
+# requests>=2.31
+
+# Optional: Parquet sources
+# pyarrow>=14.0
+
+# Optional: Reading existing Excel files
+# openpyxl>=3.1
